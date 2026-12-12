@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This pack has moved to [Business OS](https://github.com/Enterprise-DNA-OS/business-os).** The latest version lives at [packs/broking](https://github.com/Enterprise-DNA-OS/business-os/tree/main/packs/broking), next to 14 other industries. Start it with `npx github:Enterprise-DNA-OS/business-os new broking`. This repo is archived.
+
 <h1 align="center">Broking for Claude Code</h1>
 
 <p align="center">
